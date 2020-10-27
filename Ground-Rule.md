@@ -22,8 +22,9 @@
 
 - master
 - develop
-- feature/name 
-- release/ver (배포 전 develop을 merge)
+- feature/web/name
+- feature/ios/name 
+- release (배포 전 develop을 merge)
 - HOTFIX/name
 
 - flow
