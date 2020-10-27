@@ -13,9 +13,9 @@
 - /issue
   - /issue/get, detail, insert, delete, update
 - /milestone
-  - /milestone/get, detail, insert, delete, update
+  - /milestone/get, insert, delete, update
 - /label
-  - /label/get, detail, insert, delete, update
+  - /label/get, insert, delete, update
 
 
 > 2020.10.26 ~ 2020.10.30일 까지의 작업
