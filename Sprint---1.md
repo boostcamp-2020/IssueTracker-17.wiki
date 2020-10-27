@@ -6,7 +6,17 @@
 - 로그인 화면, 이슈 목록, 이슈 관리, 이슈 필터, 레이블 관리, 레이블 생성, 레이블 변경, 마일스톤 관리, 마일스톤 생성, 마일스톤 변경 View 및 기능 만들기
 
 ### Web
-- 
+- Sequelize Model 개발, route, controller, Passport, OAuth, API
+
+## API
+- /login
+- /issue
+  - /issue/get, detail, insert, delete, update
+- /milestone
+  - /milestone/get, detail, insert, delete, update
+- /label
+  -/label/get, detail, insert, delete, update
+
 
 > 2020.10.26 ~ 2020.10.30일 까지의 작업
 
