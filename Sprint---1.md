@@ -35,13 +35,13 @@
 - 어제 작업한 내용
   - 강진구 : Label Model 구현, Controller 에서 CRUD 구현 및 POST로 테스트 완료
   - 유선규 : 깃허브 소셜 로그인, 로그인 관련 contorller, 인증 middleware 구현
-  - 신동민 : Model 생성
+  - 신동민 : milestone Model 생성
   - 김병인 : 소셜로그인 구현(깃허브, 애플) 및 로그인 화면 완료
   - 이상윤 : 이슈 화면 구현 중 
 - 금일 작업할 내용
   - 강진구 : 
   - 유선규 : user관련 api 구현, issue관련 api 협업
-  - 신동민 : 
+  - 신동민 : milestone CRUD구현
   - 김병인 : 레이블, 마일스톤 구현
   - 이상윤 : 
 ### 목
