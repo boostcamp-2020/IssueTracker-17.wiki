@@ -43,7 +43,7 @@
   - 유선규 : user관련 api 구현, issue관련 api 협업
   - 신동민 : milestone CRUD구현
   - 김병인 : 레이블, 마일스톤 구현
-  - 이상윤 : 
+  - 이상윤 : 이슈, Filter, Edit화면 구성
 ### 목
 
 - 어제 작업한 내용
