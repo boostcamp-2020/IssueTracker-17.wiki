@@ -20,7 +20,7 @@
 - /has_label
   - https://documenter.getpostman.com/view/9916489/TVYJ6xKq
 - /has_assignee
-  - url
+  - https://documenter.getpostman.com/view/12313204/TVYJ6xUX
 - /comment
   - https://documenter.getpostman.com/view/10355851/TVYJ6xQ7
 
