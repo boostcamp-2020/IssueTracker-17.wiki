@@ -9,13 +9,20 @@
 - Sequelize Model 개발, route, controller, Passport, OAuth, API
 
 ## API
-- /login
+- /user
+  - https://documenter.getpostman.com/view/12313204/TVYJ5Ggp
 - /issue
-  - /issue/get, detail, insert, delete, update
+  - 
 - /milestone
-  - /milestone/get, insert, delete, update
+  - https://documenter.getpostman.com/view/10355851/TVYJ5GXz
 - /label
-  - /label/get, insert, delete, update
+  - https://documenter.getpostman.com/view/9916489/TVYJ5GcP
+- /has_label
+  - https://documenter.getpostman.com/view/9916489/TVYJ6xKq
+- /has_assignee
+  - 
+- /comment
+  - 
 
 
 > 2020.10.26 ~ 2020.10.30일 까지의 작업
@@ -47,13 +54,13 @@
 ### 목
 
 - 어제 작업한 내용
-  - 강진구 : 
+  - 강진구 : issue insert 구현, has_label CRUD 구현
   - 유선규 : user관련 api 구현, issueDelete api 구현, issue has_assignee CRUD 구현 시작
   - 신동민 : milestone CRUD구현, issue Update restapi구현, comment CRUD구현 
   - 김병인 : 레이블 View 구현
   - 이상윤 : Navigation controller, tab bar controller 추가, 이슈 화면 table view 구현
 - 금일 작업할 내용
-  - 강진구 : 
+  - 강진구 : has_label CRUD test, API Documentation 만들기, API 서버 ncloud 배포
   - 유선규 : issue has_assignee, has lable api 구현, 백엔드 캐시 알아보기
   - 신동민 : comment CRUD test 및 PR, api doc 작성
   - 김병인 : 레이블 추가/생성 모달 및 마일스톤 구현 
