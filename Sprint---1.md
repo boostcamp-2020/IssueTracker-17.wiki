@@ -12,7 +12,7 @@
 - /user
   - https://documenter.getpostman.com/view/12313204/TVYJ5Ggp
 - /issue
-  - url
+  - https://documenter.getpostman.com/view/12313204/TVYJ7HRZ
 - /milestone
   - https://documenter.getpostman.com/view/10355851/TVYJ5GXz
 - /label
