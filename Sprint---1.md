@@ -12,7 +12,7 @@
 - /user
   - https://documenter.getpostman.com/view/12313204/TVYJ5Ggp
 - /issue
-  - 
+  - url
 - /milestone
   - https://documenter.getpostman.com/view/10355851/TVYJ5GXz
 - /label
@@ -20,9 +20,9 @@
 - /has_label
   - https://documenter.getpostman.com/view/9916489/TVYJ6xKq
 - /has_assignee
-  - 
+  - url
 - /comment
-  - 
+  - url
 
 
 > 2020.10.26 ~ 2020.10.30일 까지의 작업
