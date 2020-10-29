@@ -54,7 +54,7 @@
   - 이상윤 :
 - 금일 작업할 내용
   - 강진구 : 
-  - 유선규 : issue has_assignee, has lable api 구현
+  - 유선규 : issue has_assignee, has lable api 구현, 백엔드 캐시 알아보기
   - 신동민 : 
   - 김병인 : 
   - 이상윤 : 
