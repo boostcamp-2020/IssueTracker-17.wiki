@@ -22,7 +22,7 @@
 - /has_assignee
   - url
 - /comment
-  - url
+  - https://documenter.getpostman.com/view/10355851/TVYJ6xQ7
 
 
 > 2020.10.26 ~ 2020.10.30일 까지의 작업
