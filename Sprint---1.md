@@ -47,7 +47,17 @@
 ### 목
 
 - 어제 작업한 내용
+  - 강진구 : 
+  - 유선규 : user관련 api 구현, issueDelete api 구현, issue has_assignee CRUD 구현 시작
+  - 신동민 : 
+  - 김병인 : 
+  - 이상윤 :
 - 금일 작업할 내용
+  - 강진구 : 
+  - 유선규 : issue has_assignee, has lable api 구현
+  - 신동민 : 
+  - 김병인 : 
+  - 이상윤 : 
 
 ### 금
 
