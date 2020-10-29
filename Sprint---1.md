@@ -51,13 +51,13 @@
   - 유선규 : user관련 api 구현, issueDelete api 구현, issue has_assignee CRUD 구현 시작
   - 신동민 : 
   - 김병인 : 레이블 View 구현
-  - 이상윤 :
+  - 이상윤 : Navigation controller, tab bar controller 추가, 이슈 화면 table view 구현
 - 금일 작업할 내용
   - 강진구 : 
   - 유선규 : issue has_assignee, has lable api 구현, 백엔드 캐시 알아보기
   - 신동민 : 
   - 김병인 : 레이블 추가/생성 모달 및 마일스톤 구현 
-  - 이상윤 : 
+  - 이상윤 : 이슈 테이블 구현 마무리, filter modal page 구현
 
 ### 금
 
