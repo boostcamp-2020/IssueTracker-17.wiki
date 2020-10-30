@@ -71,7 +71,7 @@
 - 어제 작업한 내용
   - 강진구 : 
   - 유선규 : issue has_assignee, api doc 작업, issue model 보완
-  - 신동민 : 
+  - 신동민 : comment CRUD test 및 PR, api doc 작성, React 스터디
   - 김병인 : 
   - 이상윤 : 
 - 금일 작업할 내용
