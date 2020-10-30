@@ -34,7 +34,8 @@
     - release 이후 버그픽스는 HOTFIX/name -> release로 merge
 
 ## PULL_REQUEST_TEMPLATE
-> 한줄요약
+> Feature/web/한줄요약
+> Feature/ios/한줄요약
 
 ### related issue
 
