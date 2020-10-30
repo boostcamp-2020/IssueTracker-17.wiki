@@ -7,3 +7,5 @@
 
 ### 피어세션👨‍👦‍👦
 * [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-17/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98%F0%9F%91%A8%E2%80%8D%F0%9F%91%A6%E2%80%8D%F0%9F%91%A6)
+
+### 회고✏
