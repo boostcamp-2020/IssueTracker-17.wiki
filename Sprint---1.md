@@ -73,7 +73,7 @@
   - 유선규 : issue has_assignee, api doc 작업, issue model 보완
   - 신동민 : comment CRUD test 및 PR, api doc 작성, React 스터디
   - 김병인 : 
-  - 이상윤 : 
+  - 이상윤 : 이슈 화면 전체선택, 해제 구현 및 하단 tab bar 개선중
 - 금일 작업할 내용
   - 버그수정, 피어세션 및 데모
 
