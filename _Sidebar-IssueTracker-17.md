@@ -12,7 +12,7 @@
 * [1주차](https://github.com/boostcamp-2020/IssueTracker-17/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ### 오프라인 회의록 📝
-* [11월 27일]()
+* [10월 27일]()
 
 ### API 명세서 목록
 * [Login](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5BAPI%5D-api-%EB%AC%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
