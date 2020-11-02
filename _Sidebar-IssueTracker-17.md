@@ -1,5 +1,5 @@
 ### Documents 📄
-* [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-documents)
+* [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-17/wiki/DB-명세서)
 * [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-17/wiki/Ground-Rule)
 * [API documents](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-documents)
 
