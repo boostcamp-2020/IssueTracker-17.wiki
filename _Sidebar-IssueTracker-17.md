@@ -10,3 +10,6 @@
 
 ### 회고 ✏
 * [1주차](https://github.com/boostcamp-2020/IssueTracker-17/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+### 오프라인 회의록 📝
+* [11월 27일]()
