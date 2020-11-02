@@ -1,14 +1,26 @@
-# 🎉 이슈트래커 위키에 오신 것을 환영합니다. 🎉
+# 🥳 Welcome to IssueTracker-17 🥳
 
-## 👨‍💻 참여자
-iOS APP DEV 2  
-FULL STACK WEB 3  
-  
-`J008` : 강진구<br>
-`J101` : 신동민<br>
-`J124` : 유선규<br>
-`S008` : 김병인<br>
-`S038` : 이상윤
+## 🕹 팀 소개 
+🖥J008 강진구
+
+🖥J101 신동민
+
+🖥J124 유선규
+
+📱S008 김병인
+
+📱S038 이상윤
+
+## 💪 팀 Rule
+- [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-17/wiki/Ground-Rule)
+
+---
+---
+---
+
+
+
+
 
 ## 계획서 목록
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-17/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)  
