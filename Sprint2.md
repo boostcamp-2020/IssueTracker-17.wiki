@@ -29,3 +29,17 @@
   - 신동민 : 
   - 김병인 : 
   - 이상윤 : 
+
+### 목
+- 어제 작업한 내용
+  - 강진구 : Label 페이지 스켈레톤 코드 구현, 리액트 공부
+  - 유선규 : new Issue 페이지 editBox 설계 및 구현, debouncd hook 구현, 리액트 공부
+  - 신동민 : 
+  - 김병인 : 
+  - 이상윤 : 
+- 금일 작업할 내용
+  - 강진구 : Label 페이지 기능( New Label, label list, label update, label delete)구현 및 CSS 적용
+  - 유선규 : 리액트 공부, newIssue 페이지 Selectbox 구현 및 reducer 사용
+  - 신동민 : 
+  - 김병인 : 
+  - 이상윤 : 
