@@ -53,7 +53,7 @@
 ### 금
 
 - 어제 작업한 내용
-  - 강진구 : 
+  - 강진구 : has_label CRUD test, API Documentation 만들기, API 서버 ncloud 배포
   - 유선규 : issue has_assignee, api doc 작업, issue model 보완
   - 신동민 : comment CRUD test 및 PR, api doc 작성, React 스터디
   - 김병인 : 레이블 추가 / 생성 모달 구현 및 마일스톤 ViewPage 구현
