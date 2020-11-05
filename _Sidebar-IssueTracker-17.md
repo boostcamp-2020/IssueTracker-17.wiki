@@ -18,6 +18,6 @@
 * [11월 02일](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5B%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8%5D-11%EC%9B%94-02%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### API 명세서 목록
-* [Login](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5BAPI%5D-api-%EB%AC%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
+* [Login](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5BAPI%5D-login)
 * [Label](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-:-Label)
 
