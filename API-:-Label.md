@@ -141,7 +141,7 @@ http://115.85.181.19:3000/label
 
 ## Request 예시
 ```json
-//Post Method
+//Put Method
 http://115.85.181.19:3000/label
 ```
 
@@ -186,7 +186,7 @@ http://115.85.181.19:3000/label
 
 ## Request 예시
 ```json
-//Post Method
+//Delete Method
 http://115.85.181.19:3000/label
 ```
 
