@@ -10,8 +10,8 @@
 | :--------- | ----------------------------------------------------: | :-------------------------------: | :--------: |
 | type       |                                                     1 | 로그인 플랫폼 Github: 1, Apple: 2 |          |
 | identifier |                                              12345678 |            계정 식별자            |          |
-| name       |                                                 test1 |           계정 nickname           | o        |
-| profileUrl | https://avatars3.githubusercontent.com/u/12345678?v=4 |       계정 프로필 사진 url        | o        |
+| name       |                                                 test1 |           계정 nickname           | o(type: 2)|
+| profileUrl | https://avatars3.githubusercontent.com/u/12345678?v=4 |       계정 프로필 사진 url        | o(type: 2)|
 
 ### Request 예시
 ```json
