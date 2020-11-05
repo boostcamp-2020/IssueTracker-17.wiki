@@ -19,3 +19,5 @@
 
 ### API 명세서 목록
 * [Login](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5BAPI%5D-api-%EB%AC%B8%EC%84%9C-%EC%98%88%EC%8B%9C)
+* [Label](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-:-Label)
+
