@@ -7,8 +7,8 @@
 
 
 ## Request-body
-Web의 경우 전달 Form Tag의 Input 의 Name = 'img' 로 설정하여 이미지와 함께 전달해야합니다.  
-IOS의 경우 KEY = 'img' 로 설정하여 보내줘야합니다.
+- Web의 경우 전달 Form Tag의 Input 의 Name = 'img' 로 설정하여 이미지와 함께 전달해야합니다.  
+- IOS의 경우 KEY = 'img' 로 설정하여 보내줘야합니다.
 
 
 ## Request 예시
