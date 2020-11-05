@@ -1,6 +1,6 @@
 # has_Assignee Get : /assignee/:issueId? (GET Method)   
 
-### **주의사항 ( /:issueId 값을 꼭 넣어줘야합니다.)**
+> ### **주의사항 ( /:issueId 값을 꼭 넣어줘야합니다.)**
 
 ## Request-Header
 
@@ -68,7 +68,7 @@ http://115.85.181.19:3000/assignee/3
 
 # has_Assignee insert : /assignee (POST Method)
 
-### **한 명 추가할 때 사용하는 api입니다. 여러명 추가는 아래 PUT 사용**
+> ### **한 명 추가할 때 사용하는 api입니다. 여러명 추가는 아래 PUT 사용**
 
 ## Request-Header
 
@@ -142,7 +142,7 @@ http://115.85.181.19:3000/assignee
 | insertAssignee | [3, 4] | 추가할 user id 리스트 |
 | deleteAssignee |    [1] | 삭제할 user id 리스트 |
 
-### **주의사항 : Delete가  모두 완료된 후 Insert가 수행됩니다.**
+> ### **주의사항 : Delete가  모두 완료된 후 Insert가 수행됩니다.**
 
 <br>
 
@@ -182,7 +182,7 @@ http://115.85.181.19:3000/assignee
 
 # Assignee delete : /assignee (DELETE Method)
 
-### **한 명 삭제할 때 사용하는 api입니다. 여러명 삭제는 PUT 사용**
+> ### **한 명 삭제할 때 사용하는 api입니다. 여러명 삭제는 PUT 사용**
 
 ## Request-Header
 
