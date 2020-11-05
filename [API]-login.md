@@ -15,7 +15,7 @@
 
 ### Request 예시
 ```json
-http://url/user/ios-login
+http://115.85.181.19:3000/user/ios-login
 ```
 
 ### Response (성공)
