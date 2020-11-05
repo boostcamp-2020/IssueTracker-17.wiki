@@ -24,3 +24,4 @@
 * [Comment](https://github.com/boostcamp-2020/IssueTracker-17/wiki/api:-Comment)
 * [Milestone](https://github.com/boostcamp-2020/IssueTracker-17/wiki/api:-Milestone)
 * [has-Label](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-:-has_Label)
+* [has-Assignee](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-:-has_Assignee)
