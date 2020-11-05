@@ -21,3 +21,4 @@
 * [Login](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5BAPI%5D-login)
 * [Label](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-:-Label)
 * [Comment](https://github.com/boostcamp-2020/IssueTracker-17/wiki/api:-Comment)
+* [Milestone](https://github.com/boostcamp-2020/IssueTracker-17/wiki/api:-Milestone)
