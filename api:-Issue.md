@@ -242,7 +242,7 @@ label 여러개 선택시 : /issue?labels=1&labels=2&labels=3
 |:---|---:|:---:|
 |userId|Integer|issue 작성자 id|
 |title| String|issue 제목|
-|contentes| String|issue 내용|
+|contents| String|issue 내용|
 |created|String(YY-MM-DD HH:MM:SS)|issue 작성시간|
 |milestoneId|Integer/Null|issue가 속한 milestoneId|
 
@@ -291,7 +291,7 @@ label 여러개 선택시 : /issue?labels=1&labels=2&labels=3
 |:---|---:|:---:|
 |id|Integer|issue id|
 |title| String|issue 제목|
-|contentes| String|issue 내용|
+|contents| String|issue 내용|
 |created|String(YY-MM-DD HH:MM:SS)|issue 수정시간|
 |milestoneId|Integer/Null|issue가 속한 milestoneId|
 |status|Integer|issue가 open/close 상태 |
