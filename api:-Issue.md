@@ -74,7 +74,7 @@ id: issue의 id
                     "type": 1,
                     "identifier": "40164248",
                     "name": "sunkest",
-                    "profile_url": "https://avatars3.githubusercontent.com/u/40164248?v=4"
+                    "profileUrl": "https://avatars3.githubusercontent.com/u/40164248?v=4"
                 }
             ]
         },
